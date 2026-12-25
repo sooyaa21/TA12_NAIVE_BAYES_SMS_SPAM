@@ -1,0 +1,473 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpamGuard AI | SMS Intelligence</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+<div class="grid-overlay"></div>
+<div class="particles" id="particles"></div>
+
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">
+                <i>✳</i>
+            </div>
+            <div>
+                <h2>SPAM<span>GUARD</span></h2>
+                <small>ARTIFICIAL INTELLIGENCE</small>
+            </div>
+        </div>
+
+        <div class="side-label">MAIN MENU</div>
+
+        <nav class="navigation">
+            <a href="#dashboard" class="nav-item active">
+                <span>◈</span> Dashboard
+            </a>
+            <a href="#scanner" class="nav-item">
+                <span>⌕</span> SMS Scanner
+            </a>
+            <a href="#analytics" class="nav-item">
+                <span>▥</span> Analytics
+            </a>
+        </nav>
+
+        <div class="side-label system-label">SYSTEM</div>
+
+        <div class="system-card">
+            <div class="system-status">
+                <span class="pulse-dot"></span>
+                SYSTEM ONLINE
+            </div>
+            <p>Naive Bayes Engine</p>
+            <small>Multinomial Classification</small>
+            <div class="system-line">
+                <span></span>
+            </div>
+            <div class="system-footer">
+                <span>AI ENGINE</span>
+                <strong>ACTIVE</strong>
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="mini-avatar">AI</div>
+            <div>
+                <strong>SpamGuard Intelligence</strong>
+                <small>SMS Protection System</small>
+            </div>
+        </div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="dashboard">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">WORKSPACE <span>/</span> OVERVIEW</div>
+                <h1>Intelligence <span>Dashboard</span></h1>
+            </div>
+
+            <div class="topbar-right">
+                <div class="live-indicator">
+                    <span class="pulse-dot"></span>
+                    LIVE SYSTEM
+                </div>
+                <div class="date-box" id="currentDate">SYSTEM ACTIVE</div>
+            </div>
+        </header>
+
+
+        <!-- HERO -->
+        <section class="hero-card">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <span class="sparkle">✦</span>
+                    AI POWERED SMS PROTECTION
+                </div>
+
+                <h2>
+                    Detect threats.<br>
+                    <span>Protect your messages.</span>
+                </h2>
+
+                <p>
+                    Analisis pesan SMS menggunakan kecerdasan buatan
+                    berbasis Multinomial Naive Bayes untuk mengenali
+                    pesan Spam dan pesan biasa.
+                </p>
+
+                <a href="#scanner" class="hero-button">
+                    Start Scanning <span>↗</span>
+                </a>
+            </div>
+
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="core-glow"></div>
+
+                <div class="ai-core">
+                    <div class="core-inner">
+                        <span>✳</span>
+                        <small>AI</small>
+                    </div>
+                </div>
+
+                <div class="orbit-label label-top">NEURAL ENGINE</div>
+                <div class="orbit-label label-bottom">THREAT DETECTION</div>
+                <div class="floating-node node-one">01</div>
+                <div class="floating-node node-two">AI</div>
+            </div>
+
+            <div class="hero-decoration">SG / 12</div>
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon purple">▤</span>
+                    <span class="stat-caption">DATASET SIZE</span>
+                </div>
+                <h3 class="counter" data-target="5169">0</h3>
+                <div class="stat-bottom">
+                    <span class="status-text">● TRAINING DATA</span>
+                    <span>SMS RECORDS</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon blue">◈</span>
+                    <span class="stat-caption">MODEL ACCURACY</span>
+                </div>
+                <h3 class="counter" data-target="96.81" data-decimal="true">0</h3>
+                <div class="stat-bottom">
+                    <span class="status-text">● MODEL PERFORMANCE</span>
+                    <span>PERCENT</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon green">✓</span>
+                    <span class="stat-caption">HAM MESSAGES</span>
+                </div>
+                <h3 class="counter" data-target="4516">0</h3>
+                <div class="stat-bottom">
+                    <span class="status-text green-text">● LEGITIMATE</span>
+                    <span>87.37%</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon red">⚠</span>
+                    <span class="stat-caption">SPAM MESSAGES</span>
+                </div>
+                <h3 class="counter" data-target="653">0</h3>
+                <div class="stat-bottom">
+                    <span class="status-text red-text">● DETECTED SPAM</span>
+                    <span>12.63%</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- SCANNER SECTION -->
+        <section class="scanner-section" id="scanner">
+
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">INTELLIGENT ANALYSIS</div>
+                    <h2>SMS <span>Threat Scanner</span></h2>
+                    <p>Masukkan pesan untuk memeriksa potensi Spam.</p>
+                </div>
+
+                <div class="scan-id">ENGINE / MNB-001</div>
+            </div>
+
+            <div class="scanner-layout">
+
+                <!-- INPUT PANEL -->
+                <div class="glass-panel input-panel">
+
+                    <div class="panel-heading">
+                        <div class="panel-icon">⌕</div>
+                        <div>
+                            <h3>Message Input</h3>
+                            <small>ENTER YOUR SMS CONTENT</small>
+                        </div>
+                        <span class="secure-label">SECURE INPUT</span>
+                    </div>
+
+                    <label for="smsMessage">SMS MESSAGE</label>
+
+                    <textarea
+                        id="smsMessage"
+                        maxlength="2000"
+                        placeholder="Paste your SMS message here...&#10;&#10;Contoh: Congratulations! You have won a free prize. Click now to claim your reward."
+                    ></textarea>
+
+                    <div class="input-footer">
+                        <span id="charCount">0 / 2000 characters</span>
+                        <button type="button" id="clearBtn" class="clear-button">
+                            ✕ Clear text
+                        </button>
+                    </div>
+
+                    <button type="button" id="scanBtn" class="scan-button">
+                        <span class="scan-button-icon">⌕</span>
+                        <span id="scanButtonText">ANALYZE MESSAGE</span>
+                        <span class="button-arrow">↗</span>
+                    </button>
+
+                    <div class="input-note">
+                        <span>◈</span>
+                        Your message is analyzed by the local AI classification model.
+                    </div>
+
+                    <div class="sample-section">
+                        <span>TRY SAMPLE MESSAGE</span>
+                        <div class="sample-buttons">
+                            <button type="button" class="sample-btn" data-sample="Hey, are you coming to class today? See you later.">
+                                Normal SMS
+                            </button>
+                            <button type="button" class="sample-btn" data-sample="CONGRATULATIONS! You have won a FREE prize. Click now to claim your cash reward!">
+                                Spam SMS
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- RESULT PANEL -->
+                <div class="glass-panel result-panel">
+
+                    <div class="panel-heading">
+                        <div class="panel-icon result-icon">◉</div>
+                        <div>
+                            <h3>Detection Result</h3>
+                            <small>AI CLASSIFICATION OUTPUT</small>
+                        </div>
+                        <span class="result-live">● LIVE</span>
+                    </div>
+
+                    <div class="result-placeholder" id="resultPlaceholder">
+                        <div class="placeholder-orbit">
+                            <div class="placeholder-core">✳</div>
+                        </div>
+                        <h3>Awaiting Analysis</h3>
+                        <p>Hasil pemeriksaan pesan akan muncul di sini setelah proses scanning.</p>
+                        <div class="placeholder-line"></div>
+                        <span>READY TO SCAN</span>
+                    </div>
+
+
+                    <!-- SCANNING -->
+                    <div class="scanning-state hidden" id="scanningState">
+                        <div class="scanner-animation">
+                            <div class="scanner-ring ring-a"></div>
+                            <div class="scanner-ring ring-b"></div>
+                            <div class="scanner-center">✳</div>
+                            <div class="scanner-beam"></div>
+                        </div>
+                        <h3>Analyzing Message...</h3>
+                        <p id="scanStatus">Initializing AI engine</p>
+                        <div class="scan-progress">
+                            <div id="scanProgressBar"></div>
+                        </div>
+                        <span class="scan-percentage" id="scanPercentage">0%</span>
+                    </div>
+
+
+                    <!-- RESULT -->
+                    <div class="result-content hidden" id="resultContent">
+
+                        <div class="result-badge" id="resultBadge">
+                            <span id="resultSymbol">✓</span>
+                        </div>
+
+                        <div class="result-category" id="resultCategory">HAM</div>
+                        <h3 id="resultTitle">Message is Safe</h3>
+                        <p id="resultDescription"></p>
+
+                        <div class="confidence-box">
+                            <div class="confidence-heading">
+                                <span>CLASSIFICATION CONFIDENCE</span>
+                                <strong id="confidenceValue">0%</strong>
+                            </div>
+                            <div class="confidence-track">
+                                <div id="confidenceBar"></div>
+                            </div>
+                        </div>
+
+                        <div class="probability-list">
+
+                            <div class="probability-item">
+                                <div class="probability-heading">
+                                    <span><i class="legend-dot ham-dot"></i> HAM</span>
+                                    <strong id="hamValue">0%</strong>
+                                </div>
+                                <div class="probability-track">
+                                    <div class="probability-fill ham-fill" id="hamBar"></div>
+                                </div>
+                            </div>
+
+                            <div class="probability-item">
+                                <div class="probability-heading">
+                                    <span><i class="legend-dot spam-dot"></i> SPAM</span>
+                                    <strong id="spamValue">0%</strong>
+                                </div>
+                                <div class="probability-track">
+                                    <div class="probability-fill spam-fill" id="spamBar"></div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="result-message">
+                            <span>◈</span>
+                            <p id="resultMessage">Analysis completed successfully.</p>
+                        </div>
+
+                        <button type="button" id="resetBtn" class="reset-button">
+                            ↻ SCAN ANOTHER MESSAGE
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ANALYTICS -->
+        <section class="analytics-section" id="analytics">
+
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">MODEL INSIGHTS</div>
+                    <h2>Dataset <span>Analytics</span></h2>
+                    <p>Ringkasan distribusi data yang digunakan untuk pelatihan model.</p>
+                </div>
+                <div class="analytics-tag">DATASET / SMS SPAM COLLECTION</div>
+            </div>
+
+            <div class="analytics-grid">
+
+                <div class="glass-panel chart-panel">
+                    <div class="chart-heading">
+                        <div>
+                            <h3>Class Distribution</h3>
+                            <small>HAM VS SPAM DATASET</small>
+                        </div>
+                        <span class="chart-menu">•••</span>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="distributionChart"></canvas>
+                    </div>
+
+                    <div class="chart-legend">
+                        <span><i class="legend-dot ham-dot"></i> Ham 87.37%</span>
+                        <span><i class="legend-dot spam-dot"></i> Spam 12.63%</span>
+                    </div>
+                </div>
+
+
+                <div class="glass-panel model-panel">
+                    <div class="chart-heading">
+                        <div>
+                            <h3>Model Information</h3>
+                            <small>CLASSIFICATION ENGINE</small>
+                        </div>
+                        <span class="model-icon">✳</span>
+                    </div>
+
+                    <div class="model-name">
+                        <div class="model-symbol">NB</div>
+                        <div>
+                            <strong>Multinomial Naive Bayes</strong>
+                            <small>Probabilistic Machine Learning</small>
+                        </div>
+                    </div>
+
+                    <div class="model-info-list">
+                        <div>
+                            <span>Feature Extraction</span>
+                            <strong>CountVectorizer</strong>
+                        </div>
+                        <div>
+                            <span>Unique Vocabulary</span>
+                            <strong>8,546 Words</strong>
+                        </div>
+                        <div>
+                            <span>Training Data</span>
+                            <strong>4,135 SMS</strong>
+                        </div>
+                        <div>
+                            <span>Testing Data</span>
+                            <strong>1,034 SMS</strong>
+                        </div>
+                        <div>
+                            <span>Laplace Smoothing</span>
+                            <strong>Alpha = 1.0</strong>
+                        </div>
+                    </div>
+
+                    <div class="model-footer">
+                        <span class="pulse-dot"></span>
+                        MODEL TRAINED & READY
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-brand">
+                <span>✳</span> SPAMGUARD AI
+            </div>
+            <p>Intelligent SMS Classification System · Multinomial Naive Bayes</p>
+            <span class="footer-version">VERSION 1.0 / TA-12</span>
+        </footer>
+
+    </main>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
